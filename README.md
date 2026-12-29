@@ -18,3 +18,13 @@ With CharacterKit 4.2.1 and the local CharacterForge exporter in sibling directo
 ```
 
 Assets © Axient Inc. Third-party notices are in BipedNotices.txt. Distribution of these files does not grant a license to the private SDK.
+
+## Runtime/v1
+
+The four-model runtime uses catalog.json to check for updates. Each catalog
+contains a signed payload, a monotonically increasing generation, and a
+SHA-256 and size for every optional data file. Immutable objects are shared
+by models. Existing RealityKit payloads retain their original paths. Generation
+2 changes Jindo and Snowcap to a smaller lossless skin encoding.
+Only the SDK host can execute playback. The data repository contains no code
+to load into an app. Keep the public verification key in the trusted SDK.
