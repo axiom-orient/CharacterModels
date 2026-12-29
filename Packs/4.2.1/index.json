@@ -1,0 +1,192 @@
+{
+  "catalog": "ad7ae7eeb65511377fbdb928af7d2de1834b12b4eeea2fa8e808a6b0c3e9ef56",
+  "files": {
+    "AnimalResidents/chkit-capybara.json.lzfse": {
+      "sha256": "0c79b63a7d58dc13284b84980b53056bf23ce936ff6cf3f2f8c00a0c80237f4c",
+      "size": 74302
+    },
+    "AnimalResidents/chkit-capybara.usdz": {
+      "sha256": "d344dd03b21d2e93726f88487da69d5f18260f6fcfd4bdf5ecaadedadd4e0a63",
+      "size": 1729896
+    },
+    "AnimalResidents/chkit-longhair-cat.json.lzfse": {
+      "sha256": "129be725febeba9bb0248e533358442943a280b80457db59bdab36ac1e347d28",
+      "size": 78205
+    },
+    "AnimalResidents/chkit-longhair-cat.usdz": {
+      "sha256": "9ee88708fe4cd9fcf25f18e236091faeb82bfd79ba8ff44626119f72d0735431",
+      "size": 2148397
+    },
+    "Companions/BipedNotices.txt": {
+      "sha256": "6b3bd5f0535e54f9507a76d6901eaa04d61be4c548c93e0c7db4f8eed588e025",
+      "size": 4614
+    },
+    "Companions/bipeds.ckart": {
+      "sha256": "7b08ba4094334c04e74393c70ed88f34a22f835319d881b72dace96174fad387",
+      "size": 27840
+    },
+    "Companions/companions.ckart": {
+      "sha256": "46cbc942d17aaa3148c09922cf703fdcaade1fa70ac72ff7d8dea5efddd42db0",
+      "size": 22881
+    },
+    "Companions/performance.ckmotion": {
+      "sha256": "327b6e15fee83f3385a07e1cf833a164b06f6f273ac133f192c950be4b70a763",
+      "size": 1330
+    },
+    "FullBodyCat/full-body-cat-loaf.png": {
+      "sha256": "a6cdc35fd7f455efa4d9de54679b11f9b2cfc0fb678d0b853d4623afd59d4f75",
+      "size": 450849
+    },
+    "FullBodyCat/full-body-cat-right-walk-body.png": {
+      "sha256": "f61339e8331d87bd1b39eb35b4b23e9a2a3f985092e9084f256063e3a2c2abdb",
+      "size": 436599
+    },
+    "FullBodyCat/full-body-cat-stand.png": {
+      "sha256": "e50d3c03368adb611fd96d5f95c55152cd1fad4640fb7c4a4e94a1fa90d3d7ce",
+      "size": 406972
+    },
+    "Round/GNM-license.txt": {
+      "sha256": "cac9be4ebd1aec4121e07a888d527b84035c4ffbd335aca442b19be9a30f28cc",
+      "size": 12822
+    },
+    "Round/GNM-notice.txt": {
+      "sha256": "30f793dc24100c4c0a989f46bdbdda04e86977b56bf4e1d6605b012da476b21b",
+      "size": 879
+    },
+    "Round/cloth.lzfse": {
+      "sha256": "efad46faf7838a16a16ca298e06485fa7c51af45eef18850112da57a6a2effa1",
+      "size": 1414462
+    },
+    "Round/pilot.lzfse": {
+      "sha256": "d1bf8b9cd8f334f569a02b4a8d31cad69fe0b35e9236e7f394dc57b490a43901",
+      "size": 523879
+    },
+    "Round/round-body.ckfit": {
+      "sha256": "45aa2dd4e2b2db8a938570bbaff88b03e72602d6a0043d3d2967cee1bf131816",
+      "size": 112548
+    },
+    "Round/traveler-sections.json": {
+      "sha256": "cf9009061ad86ab0b8a60d73730c0b606bc95cfcfd7d4a22cef7ad3557ea868c",
+      "size": 28711
+    },
+    "Skins/fennec.ckskin.lzfse": {
+      "sha256": "818d5d27290f2d98c7d12967efb1bf61bbde70bd57e79bc84546d8faa57bfc8e",
+      "size": 824439
+    },
+    "Skins/jindo.ckskin.lzfse": {
+      "sha256": "f09605afd3baa732428d96dcf33904ded9ad7d3a7c7234f5547f446bf55add5b",
+      "size": 821280
+    },
+    "Skins/wolf.ckskin.lzfse": {
+      "sha256": "b13c41489afd9ea04772b621b61e035e0343fd63d07edc5b9926c781f183f19b",
+      "size": 837875
+    },
+    "en.lproj/Character.strings": {
+      "sha256": "5d666b8a7f680dcd249954eafdf8be0bb26ef1c90fcb658130455593ffe2c9bd",
+      "size": 4873
+    },
+    "en.lproj/Localizable.strings": {
+      "sha256": "c87122cb23c4a741f7c751297763ba86ba9b882a7a089aa7007d8f10998798a1",
+      "size": 330
+    },
+    "ja.lproj/Localizable.strings": {
+      "sha256": "1de8525ed73d3799bd1984a68d1d185a848d1daa1a278c58025217895320718e",
+      "size": 418
+    },
+    "ko.lproj/Character.strings": {
+      "sha256": "fdafccd0daf9974201a867d2a7f213bed109122c796f8a589c6ad6c07adfbcdc",
+      "size": 5690
+    },
+    "ko.lproj/Localizable.strings": {
+      "sha256": "62436a236a534d1b1381c9b6251c7f7d62d5fc29e7df5693b2a7efa7f40da504",
+      "size": 391
+    }
+  },
+  "format": "CharacterKit.catalog.1",
+  "models": {
+    "arcade": [
+      "mesh",
+      "Round/cloth.lzfse",
+      "Round/round-body.ckfit",
+      "Round/pilot.lzfse"
+    ],
+    "bellhop": [
+      "mesh"
+    ],
+    "black.2d": [
+      "flat"
+    ],
+    "boy": [
+      "mesh"
+    ],
+    "boy.2d": [
+      "flat"
+    ],
+    "capybara": [
+      "reality",
+      "AnimalResidents/chkit-capybara.usdz",
+      "AnimalResidents/chkit-capybara.json.lzfse"
+    ],
+    "crayonCat": [
+      "kitten"
+    ],
+    "feltCat": [
+      "kitten",
+      "FullBodyCat/full-body-cat-stand.png",
+      "FullBodyCat/full-body-cat-right-walk-body.png",
+      "FullBodyCat/full-body-cat-loaf.png"
+    ],
+    "fennec": [
+      "mesh",
+      "Skins/fennec.ckskin.lzfse"
+    ],
+    "forestWolf": [
+      "mesh",
+      "Skins/wolf.ckskin.lzfse"
+    ],
+    "girl": [
+      "mesh"
+    ],
+    "girl.2d": [
+      "flat"
+    ],
+    "longhairCat": [
+      "reality",
+      "AnimalResidents/chkit-longhair-cat.usdz",
+      "AnimalResidents/chkit-longhair-cat.json.lzfse"
+    ],
+    "snowcapCat": [
+      "mesh",
+      "Skins/jindo.ckskin.lzfse"
+    ],
+    "traveler": [
+      "mesh",
+      "Round/cloth.lzfse",
+      "Round/round-body.ckfit",
+      "Round/traveler-sections.json"
+    ],
+    "whiteJindo": [
+      "mesh",
+      "Skins/jindo.ckskin.lzfse"
+    ],
+    "winter": [
+      "mesh",
+      "Round/cloth.lzfse",
+      "Round/round-body.ckfit"
+    ]
+  },
+  "shared": [
+    "en.lproj/Character.strings",
+    "en.lproj/Localizable.strings",
+    "ko.lproj/Character.strings",
+    "ko.lproj/Localizable.strings",
+    "ja.lproj/Localizable.strings",
+    "Companions/BipedNotices.txt",
+    "Companions/companions.ckart",
+    "Companions/bipeds.ckart",
+    "Companions/performance.ckmotion",
+    "Round/GNM-license.txt",
+    "Round/GNM-notice.txt"
+  ],
+  "version": "4.2.1"
+}
